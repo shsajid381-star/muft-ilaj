@@ -29,6 +29,9 @@ li{margin:4px 0}
 /* hospital maps */
 .hmap{margin:18px 0 24px;border-radius:14px;overflow:hidden;border:1px solid var(--line);border-bottom:4px solid var(--gold);background:var(--gb)}.hmap iframe{display:block;width:100%;height:300px;border:0}.hmap p{margin:0;padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:15px}.hmap .hm-n{font-weight:700}.hmap a.hm-b{display:inline-block;background:linear-gradient(#1d7a52,#145a3c);color:#fff;text-decoration:none;font-weight:700;padding:9px 16px;border-radius:10px}.hmap a.hm-b:hover{color:var(--gold)}@media(max-width:600px){.hmap iframe{height:240px}.hmap a.hm-b{width:100%;text-align:center}}
 
+/* near me */
+.nm-cta{margin:14px 0 18px;padding:12px 14px;background:#f3f7f4;border:1px solid #d9e6de;border-radius:14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.nm-hint{font-size:.9rem;color:#4b5d54}
 /* en: enrich.py additions */
 .crumbs{font-size:.85rem;margin:.6rem 0 0;color:#4b5b52}.crumbs a{color:#145a3c}
 .byline{font-size:.85rem;color:#4b5b52;margin-top:-.3rem}.byline a{color:#145a3c}
