@@ -32,6 +32,9 @@ li{margin:4px 0}
 /* near me */
 .nm-cta{margin:14px 0 18px;padding:12px 14px;background:#f3f7f4;border:1px solid #d9e6de;border-radius:14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
 .nm-hint{font-size:.9rem;color:#4b5d54}
+/* il: interlink.py */
+.more-guides{background:#f3f8f5;border-left:4px solid #d6a630;padding:.6rem 1rem;margin:1.4rem 0;border-radius:6px}.more-guides .mg-h{font-weight:700;margin:0 0 .3rem}.more-guides ul{margin:0;padding-left:1.2rem;columns:2 16rem}.more-guides li{margin:.15rem 0;break-inside:avoid}
+/* /il */
 /* en: enrich.py additions */
 .crumbs{font-size:.85rem;margin:.6rem 0 0;color:#4b5b52}.crumbs a{color:#145a3c}
 .byline{font-size:.85rem;color:#4b5b52;margin-top:-.3rem}.byline a{color:#145a3c}
