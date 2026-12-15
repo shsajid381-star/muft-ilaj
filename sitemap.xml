@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
+  <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/about.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/disclaimer.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/guides/abbasi-shaheed-hospital-karachi.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/guides/al-shifa-eye-hospital.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/guides/allied-hospital-faisalabad.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
@@ -163,4 +165,5 @@
   <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/guides/spencer-eye-hospital.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/guides/sundas-foundation.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
   <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/guides/tb-hospital.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+  <url><loc>https://memorable-darkred-ostrich-95.hostingersite.com/privacy-policy.html</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 </urlset>
