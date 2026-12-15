@@ -6,6 +6,13 @@ body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Plus Jakarta
 .gtop{background:#0f4a31;color:#fff;padding:12px max(5vw,16px);border-bottom:4px solid var(--gold)}
 .gtop a{color:#fff;font-weight:700;text-decoration:none}
 .gtop a:hover{color:var(--gold)}
+/* logo: apply_logo.py */
+.gtop{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.gtop .glogo{display:inline-flex;background:#fff;border-radius:10px;padding:4px 10px;line-height:0;box-shadow:0 4px 14px -6px rgba(0,0,0,.45)}
+.gtop .glogo img{height:40px;width:auto;display:block}
+.gtop .gback{font-size:15px}
+@media(max-width:500px){.gtop .glogo img{height:34px}.gtop .gback{font-size:13.5px}}
+/* end logo */
 article{max-width:860px;margin:0 auto;padding:clamp(20px,4vw,48px) max(5vw,16px)}
 h1,h2,h3{font-weight:800}
 h1{font-size:clamp(28px,4.5vw,42px);line-height:1.12;text-wrap:balance;margin:0 0 16px;color:light-dark(#0f4a31,#e7f1ec)}
