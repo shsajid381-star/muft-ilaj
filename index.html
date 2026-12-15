@@ -60,7 +60,7 @@ input:focus,select:focus,button:focus-visible{outline:3px solid var(--teal);outl
 .warnbox{background:var(--warn);color:var(--warnink);border-radius:12px;padding:12px 16px;margin-bottom:18px;font-weight:600}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px}
 .slip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 18px 14px;position:relative;border-top:8px dashed var(--line)}
-.slip h2{font-size:22px;line-height:1.2;margin:0 0 2px}
+.slip h3{font-size:22px;line-height:1.2;margin:0 0 2px}
 .slip .ur.nm{font-size:17px;color:var(--mut);margin:0}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--tealbg);color:var(--teal);margin:6px 6px 0 0}
 .tag.free{background:var(--teal);color:var(--bg)}
@@ -99,7 +99,7 @@ footer{border-top:1px solid var(--line);color:var(--mut);font-size:14px}
 .gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:12px}
 .grow{border:1px solid var(--line);border-left:6px solid var(--teal);border-radius:12px;padding:12px 14px;background:var(--card)}
 .grow.tX{border-left-color:#7a3fb5}.grow.tD{border-left-color:var(--teal)}.grow.tT{border-left-color:#2f7fbf}.grow.tW{border-left-color:#d4477a}.grow.tC{border-left-color:#6b8f3a}.grow.tM{border-left-color:#c27a00}.grow.tU{border-left-color:var(--mut);opacity:.85}
-.grow h3{font-size:17px;margin:0 0 6px;line-height:1.3}
+.grow h4{font-size:17px;margin:0 0 6px;line-height:1.3}
 .grow p{margin:4px 0;font-size:15px}
 .call{display:inline-block;background:var(--teal);color:var(--bg);text-decoration:none;font-weight:800;padding:8px 14px;border-radius:999px;margin:4px 6px 0 0}
 .tag.bad{background:var(--red);color:#fff}
@@ -125,7 +125,7 @@ h1.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:1.7;font-size:clamp(24p
 #govt{background:var(--bg)!important}
 #govt .row3,#finder .row{background:var(--tealbg);padding:14px;border-radius:16px}
 .grow{background:var(--card);border:1px solid var(--line);border-left-width:6px;border-radius:14px;padding:14px 16px;box-shadow:0 1px 0 var(--line)}
-.grow h3{font-size:18px}
+.grow h4{font-size:18px}
 .call{background:var(--teal);color:var(--bg);font-size:16px;padding:9px 16px}
 .call:hover{filter:brightness(1.1)}
 .dbtn{border-radius:14px;border:1.5px solid var(--line);background:var(--card)}
@@ -138,7 +138,7 @@ h1.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:1.7;font-size:clamp(24p
 .khi-h{margin:0 0 14px}
 .ghead{display:flex;gap:12px;align-items:flex-start}
 .gico{flex:0 0 40px;height:40px;border-radius:12px;display:grid;place-items:center;box-shadow:inset 0 -3px 0 rgba(0,0,0,.15)}
-.ghead h3{margin-top:6px}
+.ghead h4{margin-top:6px}
 .hero{background:radial-gradient(120% 80% at 75% 30%,#123f2e 0%,#06140f 60%);color:#fff;position:relative;overflow:hidden}
 .hero::after{content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;background:radial-gradient(50% 60% at 50% 0%,rgba(232,178,58,.18),transparent 70%);pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
@@ -174,7 +174,7 @@ h1.ur{font-family:"Noto Nastaliq Urdu",serif;line-height:1.7;font-size:clamp(24p
 @media(max-width:600px){.pt{min-height:0;padding:10px 12px;font-size:15px}.pt b{font-size:24px}.pt.ur{font-size:14px}.jump .wrap{gap:6px}.jump a{padding:8px 10px;font-size:14px}}
 [dir=rtl] .grow{border-left-width:1px;border-right-width:6px}
 [dir=rtl] .grow.tX{border-right-color:#7a3fb5}[dir=rtl] .grow.tW{border-right-color:#d4477a}[dir=rtl] .grow.tD{border-right-color:var(--teal)}[dir=rtl] .grow.tT{border-right-color:#2f7fbf}[dir=rtl] .grow.tC{border-right-color:#6b8f3a}[dir=rtl] .grow.tM{border-right-color:#c27a00}
-[dir=rtl] .grow h3,[dir=rtl] .grow p,[dir=rtl] .srow h3,[dir=rtl] .slip h2,[dir=rtl] .dbtn{direction:ltr;text-align:right}
+[dir=rtl] .grow h4,[dir=rtl] .grow p,[dir=rtl] .srow h3,[dir=rtl] .slip h3,[dir=rtl] .dbtn{direction:ltr;text-align:right}
 @media(max-width:800px){.row3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.row3>div:first-child{grid-column:1/-1}}
 @media(max-width:600px){.row{grid-template-columns:minmax(0,1fr)}dl{grid-template-columns:minmax(0,1fr)}dt{margin-top:4px}}
 @media(prefers-reduced-motion:no-preference){.slip{animation:in .25s ease-out both}@keyframes in{from{opacity:0;transform:translateY(6px)}}}
@@ -299,7 +299,7 @@ footer{background:var(--g3);color:#d9ebe2;padding:0}
 .fi{width:38px;height:38px;border:1.5px solid rgba(255,255,255,.7);border-radius:50%;display:grid;place-items:center;flex:none}
 .fmain{background:var(--g3)}
 .fcols{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.3fr;gap:28px}
-.fcol h3{color:#fff;font-size:17px;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid rgba(255,212,107,.6);display:inline-block}
+.fcol .fh{color:#fff;font-size:17px;margin:0 0 10px;padding-bottom:8px;border-bottom:2px solid rgba(255,212,107,.6);display:inline-block}
 .fcol p{font-size:14px;line-height:1.7;margin:0 0 8px}
 .fcol ul{list-style:none;margin:0;padding:0;font-size:14px}.fcol li{padding:4px 0}
 .fcol li::before{content:"› ";color:#ffd46b;font-weight:700}
@@ -392,7 +392,7 @@ footer{border-top:4px solid var(--gd);background:var(--g2);color:#c6ddd0}
 .fs a:hover{background:var(--g2)}
 .fi{border-color:var(--gd);color:var(--gd);border-radius:10px;background:rgba(255,255,255,.08)}
 .fmain{background:var(--g2)}
-.fcol h3{border-bottom-color:var(--gd)}.fcol li::before{color:var(--gd)}
+.fcol .fh{border-bottom-color:var(--gd)}.fcol li::before{color:var(--gd)}
 .fbot{background:#0a3524}
 /* === 3D depth layer (v66): raised cards, lift on hover, pressed-in buttons === */
 :root{--d1:0 1px 0 rgba(255,255,255,.7) inset,0 2px 4px rgba(15,74,49,.08),0 12px 24px -12px rgba(15,74,49,.28),0 30px 60px -34px rgba(20,90,60,.45);--d2:0 1px 0 rgba(255,255,255,.7) inset,0 4px 8px rgba(15,74,49,.1),0 22px 40px -14px rgba(15,74,49,.35),0 44px 80px -40px rgba(20,90,60,.5)}
@@ -529,7 +529,7 @@ footer{border-top:4px solid var(--gd);background:var(--g2);color:#c6ddd0}
 /* sehat status buttons */
 .pcact{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.pcbtn{display:inline-flex;align-items:center;min-height:44px;padding:10px 16px;border-radius:10px;background:#145a3c;color:#fff!important;font-weight:700;text-decoration:none;box-shadow:0 3px 0 #0b3a26}.pcbtn:hover{background:#0f4a31}.pcbtn.sms{background:#d6a630;color:#17251e!important;box-shadow:0 3px 0 #a37a12}
 /* govt-l10n */
-.grow h3 .gen{display:block;font:500 12px/1.4 "Plus Jakarta Sans",Figtree,sans-serif;color:#5b6b63;margin-top:3px;text-align:inherit}
+.grow h4 .gen{display:block;font:500 12px/1.4 "Plus Jakarta Sans",Figtree,sans-serif;color:#5b6b63;margin-top:3px;text-align:inherit}
 /* govt-spec */
 .spx{margin:6px 0;font-size:13.5px;line-height:1.9}.spx b{font-weight:700;margin-inline-end:4px}
 .spc{display:inline-block;background:#e6f3ec;color:#0f4a31;border:1px solid #b9dcc8;border-radius:999px;padding:0 9px;margin:1px 2px;font-size:12.5px;line-height:1.7}
@@ -548,7 +548,10 @@ footer{border-top:4px solid var(--gd);background:var(--g2);color:#c6ddd0}
 <script type="application/ld+json" id="seo-ld">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Muft Ilaj", "alternateName": ["مفت علاج", "Free hospitals Pakistan"], "inLanguage": ["ur", "en"], "description": "Free and low-cost government and charity hospitals across Pakistan, with sehat card hospital lists."}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where can I see the sehat card hospital list?", "acceptedAnswer": {"@type": "Answer", "text": "Open the Sehat Card section of this site and pick your province and district. Punjab's own list (PHIMC) has 153 private hospitals; the federal State Life list has 496 hospitals across Pakistan (checked December 2026)."}}, {"@type": "Question", "name": "How do I check if my family is eligible for the sehat card?", "acceptedAnswer": {"@type": "Answer", "text": "Send your 13-digit CNIC number by SMS to 8500 (Punjab, Balochistan, Islamabad, AJK, Gilgit-Baltistan) or 9780 (KP). Islamabad, AJK and GB families can also check on pmhealthprogram.gov.pk."}}, {"@type": "Question", "name": "Is treatment free in a government hospital?", "acceptedAnswer": {"@type": "Answer", "text": "OPD and emergency care in government hospitals is free or costs a very small fee, but some tests and medicines may have to be bought outside. Call the hospital before you go."}}, {"@type": "Question", "name": "Where is free dialysis available?", "acceptedAnswer": {"@type": "Answer", "text": "Choose Dialysis in the problem list on this site. In Karachi, SIUT runs free dialysis at its main hospital and three centres in Shah Faisal Colony, Nazimabad and Garden West."}}, {"@type": "Question", "name": "Is there a sehat card in Sindh?", "acceptedAnswer": {"@type": "Answer", "text": "As of December 2026 we found no Sindh government health card. Families from Sindh can use the free government and charity hospitals listed on this site."}}, {"@type": "Question", "name": "What are the sehat card helpline numbers?", "acceptedAnswer": {"@type": "Answer", "text": "Punjab 0800-07542, federal card for Islamabad, AJK and GB 0800-09009, KP 0800-89898, Balochistan 0800-01001."}}]}]}</script>
 
 
-<style id="legal-css">.flegal{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:8px;font-size:13px}.flegal a{color:#d9ebe2;text-decoration:underline;text-underline-offset:3px}.flegal a:hover{color:var(--gd,#d6a630)}</style>
+<style id="legal-css">.flegal{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 18px;margin-top:8px;font-size:13px}.flegal a{color:#d9ebe2;text-decoration:underline;text-underline-offset:3px}.flegal a:hover{color:var(--gd,#d6a630)}/* headings: headings.py */
+.grow h4,.slip h3,h4.h3,.fcol .fh{font-family:"Plus Jakarta Sans",Figtree,"Noto Nastaliq Urdu",sans-serif;font-weight:800}
+/* end headings */
+</style>
 </head>
 <body>
 <div class="topbar" id="top"><div class="wrap tb">
@@ -563,19 +566,19 @@ footer{border-top:4px solid var(--gd);background:var(--g2);color:#c6ddd0}
 <section class="welcome"><div class="wrap wl">
  <div class="wcard"><h1 id="t-title">Government Hospital List: Pakistan ke free sarkari aur charity hospital</h1><div class="divi" aria-hidden="true"><i></i><span>✚</span><i></i></div><p class="sub" id="t-sub"></p><div class="cta"><button type="button" class="btn" data-nearme id="cta-near"></button><a href="#help" class="btn pri" id="cta1"></a><a href="tel:1122" class="btn sec" id="cta2"></a></div></div>
 </div><div class="strip" id="strip"></div></section>
-<section class="band pbox"><div class="wrap"><h2 class="ctitle" id="p-title"></h2><div class="divi" aria-hidden="true"><i></i><span>✚</span><i></i></div><div class="ptiles" id="ptiles"></div></div></section>
+<section class="band pbox"><div class="wrap"><h2 class="ctitle" id="p-title">Choose your province</h2><div class="divi" aria-hidden="true"><i></i><span>✚</span><i></i></div><div class="ptiles" id="ptiles"></div></div></section>
 <section class="band help" id="help"><div class="wrap">
- <div class="chead"><h2 class="ctitle" id="h-title"></h2><div class="divi" aria-hidden="true"><i></i><span>✚</span><i></i></div><p id="h-sub"></p></div><span id="h-kick" hidden></span>
+ <div class="chead"><h2 class="ctitle" id="h-title">First time here? Start here</h2><div class="divi" aria-hidden="true"><i></i><span>✚</span><i></i></div><p id="h-sub"></p></div><span id="h-kick" hidden></span>
  <div class="hq"><span class="hstep">1</span><span id="h-q1"></span></div>
  <div class="pgrid" id="hgrid"></div>
  <div class="hpanel" id="hpanel" hidden></div>
 </div></section>
-<section class="band feat" id="feat"><div class="wrap"><h2 class="ctitle" id="f-title"></h2><div class="divi" aria-hidden="true"><i></i><span>✚</span><i></i></div><p class="csub" id="f-sub"></p><div class="fgrid" id="fgrid"></div></div></section>
+<section class="band feat" id="feat"><div class="wrap"><h2 class="ctitle" id="f-title">Major government hospitals</h2><div class="divi" aria-hidden="true"><i></i><span>✚</span><i></i></div><p class="csub" id="f-sub"></p><div class="fgrid" id="fgrid"></div></div></section>
 <section class="band stats" id="stats"><div class="wrap sgrid" id="sgrid"></div></section>
 
 <section class="band" id="govt" style="border-top:1px solid var(--line);background:var(--card)">
  <div class="wrap">
-  <div class="ghd"><h2 class="sh2" id="g-title"></h2></div>
+  <div class="ghd"><h2 class="sh2" id="g-title">Government and charity hospitals in every district</h2></div>
   <p id="g-sub"></p>
   <div class="row3">
    <div><label class="lb" for="gq" id="g-q"></label><input id="gq" type="search" autocomplete="off"></div>
@@ -1657,7 +1660,7 @@ R|Mirpurkhas|Umerkot|Rural Health Centre, Mendhro Jo Par, Umerkot||Mendhro Jo Pa
 
 <section class="finder band" id="finder">
  <div class="wrap">
-  <h2 class="sh2 khi-h" id="t-khi"></h2>
+  <h2 class="sh2 khi-h" id="t-khi">Free hospitals in Karachi: doctors, timings, services</h2>
   <div class="row">
    <div><label class="lb" for="q" id="t-q"></label><input id="q" type="search" autocomplete="off"></div>
    <div><label class="lb" for="city" id="t-city"></label>
@@ -1678,7 +1681,7 @@ R|Mirpurkhas|Umerkot|Rural Health Centre, Mendhro Jo Par, Umerkot||Mendhro Jo Pa
 
 <section class="band" id="sehat" style="border-top:1px solid var(--line)">
  <div class="wrap">
-  <h2 class="sh2" id="s-title"></h2>
+  <h2 class="sh2" id="s-title">Health cards: what each province offers</h2>
   <div class="cards" id="cards"></div>
   <div class="warnbox" id="s-note"></div>
   <div class="row3">
@@ -2359,7 +2362,7 @@ function hay(h){return [h.en,h.ur,h.area,h.addr,h.free_en,h.free_ur,h.depts,h.ki
 function card(h){const t=T[L];
  const ph=h.ph.length?h.ph.map(p=>`<span class="ph">${esc(p[0])}</span>${p[1]?' <span class="src">('+esc(p[1])+')</span>':''}${p[2]==='1 source'?' <span class="src">· 1 source</span>':''}`).join('<br>')+(h.phflag?`<br><span class="flag">${t.conflict}</span>`:''):`<span class="blank">${t.na}</span>`;
  const v=x=>x?esc(x):`<span class="blank">${t.na}</span>`;
- return `<article class="slip"><h2>${esc(h.en)}</h2><p class="ur nm">${esc(h.ur)}</p>
+ return `<article class="slip"><h3>${esc(h.en)}</h3><p class="ur nm">${esc(h.ur)}</p>
  <div><span class="tag free">${esc(h.kind)}</span>${h.sehat?`<span class="tag">${L==='ur'?'صحت کارڈ کی فہرست میں شامل':'On Sehat Card list'}</span>`:''}<span class="tag">${esc(h.area)}</span>${h.spec.map(k=>`<span class="tag">${esc(lab(SPEC,k))}</span>`).join('')}</div>
  <div class="free-line"><b>${t.free}:</b> <span class="${L==='ur'?'ur':''}">${esc(L==='ur'?h.free_ur:h.free_en)}</span></div>
  <dl><dt>${t.phone}</dt><dd>${ph}</dd><dt>${t.addr}</dt><dd>${esc(h.addr)}</dd><dt>${t.time}</dt><dd>${v(h.opd)}</dd><dt>${t.off}</dt><dd>${v(h.off)}</dd><dt>${t.em}</dt><dd>${v(h.em)}</dd>
@@ -2367,8 +2370,8 @@ function card(h){const t=T[L];
  <dt>${t.docs}</dt>${h.docs||h.sched?`<dd>${t.docsy}</dd>`:`<dd class="blank">${t.docsv}</dd>`}</dl>
  ${h.note?`<p class="src">⚠ ${esc(h.note)}</p>`:''}
  <details><summary>${t.more}</summary>${L==='ur'?`<p>${esc(h.free_en)}</p>`:''}${h.depts?`<p>${esc(h.depts)}</p>`:''}
- ${h.sched?`<h3 class="h3">${t.sched}</h3><dl>${h.sched.map(d=>`<dt>${esc(d[0])}</dt><dd>${esc(d[1])}</dd>`).join('')}</dl>`:''}
- ${h.docs?`<h3 class="h3">${t.docs}</h3><ul class="docs">${h.docs.map(d=>`<li><b>${esc(d[0])}</b> — ${esc(d[1])}</li>`).join('')}</ul>`:''}
+ ${h.sched?`<h4 class="h3">${t.sched}</h4><dl>${h.sched.map(d=>`<dt>${esc(d[0])}</dt><dd>${esc(d[1])}</dd>`).join('')}</dl>`:''}
+ ${h.docs?`<h4 class="h3">${t.docs}</h4><ul class="docs">${h.docs.map(d=>`<li><b>${esc(d[0])}</b> — ${esc(d[1])}</li>`).join('')}</ul>`:''}
  ${h.docs||h.sched?`<p class="src">${t.docsrc} <a href="${esc(S[h.docsrc][1])}" target="_blank" rel="noopener">${esc(S[h.docsrc][0])}</a>. ${t.docswarn}</p>`:''}
  <ul class="src">${h.src.map(k=>`<li><a href="${esc(S[k][1])}" target="_blank" rel="noopener">${esc(S[k][0])}</a></li>`).join('')}</ul><p class="src">${t.checked}: ${CHECKED}</p></details></article>`;}
 function render(){const t=T[L];const q=st.q.trim().toLowerCase();
@@ -2513,7 +2516,7 @@ function tels(ph){return ph.split(/,\s*/).map(x=>{let d=x.replace(/\D/g,'');if(d
 const GI={X:['#7a3fb5','M4 20V9l8-5 8 5v11h-5v-5H9v5z'],W:['#d4477a','M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z'],D:['#0a6b4b','M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z'],T:['#2f7fbf','M10 4h4v6h6v4h-6v6h-4v-6H4v-4h6z'],C:['#6b8f3a','M10 6h4v4h4v4h-4v4h-4v-4H6v-4h4z'],R:['#2e8b7a','M10 6h4v4h4v4h-4v4h-4v-4H6v-4h4z'],M:['#c27a00','M12 4a3 3 0 1 1 0 6 3 3 0 0 1 0-6zM7 20c0-4 2.2-7 5-7s5 3 5 7z'],U:['#8a9a94','M5 20h14M7 20V10h10v10M9 6h6l2 4H7z'],P:['#5b6770','M4 20V8h16v12zM9 8V5h6v3M12 11v6M9 14h6']};
 function gico(t){const g=GI[t]||GI.C;return `<span class="gico" style="background:${g[0]}"><svg viewBox="0 0 24 24" width="22" height="22"><path d="${g[1]}" fill="#fff"/></svg></span>`;}
 function grow(h){const t=GS[L];const m=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(h.n.replace(/\s*\(.*?\)/g,'')+', '+h.d+', Pakistan')}`;
- return `<article class="grow t${h.t}"><div class="ghead">${gico(h.t)}${L==='ur'?`<h3>${esc(h.u)}<small class="gen" dir="ltr" lang="en">${esc(h.n)}</small></h3>`:`<h3>${esc(h.n)}</h3>`}</div><div><span class="tag ${h.t==='U'?'':'g'}">${esc(l3(GTY[h.t]))}</span>${h.x?`<span class="tag bad">${t.nf}</span>`:''}</div>
+ return `<article class="grow t${h.t}"><div class="ghead">${gico(h.t)}${L==='ur'?`<h4>${esc(h.u)}<small class="gen" dir="ltr" lang="en">${esc(h.n)}</small></h4>`:`<h4>${esc(h.n)}</h4>`}</div><div><span class="tag ${h.t==='U'?'':'g'}">${esc(l3(GTY[h.t]))}</span>${h.x?`<span class="tag bad">${t.nf}</span>`:''}</div>
  ${h.t==='U'?'':`<p>${h.ph?tels(h.ph):`<span class="blank">${t.nophone}</span>`}</p>`}${h.a?`<p>${esc(h.a)}</p>`:''}${spHtml(h)}${h.t!=='U'?`<p><a href="${m}" target="_blank" rel="noopener">📍 ${t.map}</a></p>`:''}${h.note?`<p class="src">ℹ ${esc(gnote(h.note))}</p>`:''}${h.t!=='U'?`<p><a class="wsh" target="_blank" rel="noopener" href="${waUrl(h.n+(h.ph?'\n📞 '+h.ph:'')+(h.a?'\n'+h.a:'')+'\n📍 '+m+'\n'+SITE)}">💬 ${HT[L].share}</a></p>`:''}</article>`;}
 function gOpts(){const t=GS[L];
  $('gprov').innerHTML=Object.keys(GPROV).map(k=>`<option value="${k}" ${gs.p===k?'selected':''}>${esc(l3(GPROV[k]))}${GH.some(h=>h.p===k)?' ('+GH.filter(h=>h.p===k).length+')':''}</option>`).join('');
@@ -2719,10 +2722,10 @@ function xRender(){const x=XT[L],i=li(),u=L==='ur'?'ur':'';
  $('fstrip').innerHTML=x.fs.map((t,k)=>`<a href="${FH[k]}" ${k===3?'target="_blank" rel="noopener"':''}><span class="fi"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${FI[k]}</svg></span>${esc(t)}</a>`).join('');
  const LK=[['Punjab Health (PSHealth)','https://pshealthpunjab.gov.pk/'],['KP Health','https://healthkp.gov.pk/'],['Sindh Health','https://health.sindh.gov.pk/'],['Balochistan Health','https://health.balochistan.gov.pk/'],['State Life — PM Health Card','https://statehealth.com.pk/'],['KP Sehat Card Plus','https://sehatsahulat.com.pk/']];
  const HL=[['Rescue','1122'],['Edhi','115'],['Chhipa','1020'],['PM Health Card','0800-09009'],['KP Sehat Card','0800-89898'],['Balochistan Health Card','0800-01001'],['Punjab Health Card','0800-07542']];
- $('fcols').innerHTML=`<div class="fcol ${u}"><a class="brand fbrand" href="#top"><span class="lgpill"><img class="logo" src="img/logo.webp" srcset="img/logo.webp 1x, img/logo@2x.webp 2x" width="171" height="56" alt="Muft Ilaj Pakistan" loading="lazy"></span></a><h3>${x.about}</h3><p>${esc(x.abt)}</p></div>
- <div class="fcol"><h3 class="${u}">${x.links}</h3><ul>${LK.map(l=>`<li><a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a></li>`).join('')}</ul></div>
- <div class="fcol"><h3 class="${u}">${x.hl}</h3><ul>${HL.map(h=>`<li>${h[0]}: <a href="tel:${h[1].replace(/-/g,'')}"><b>${h[1]}</b></a></li>`).join('')}</ul></div>
- <div class="fcol"><h3 class="${u}">${x.cred}</h3><p class="${u}">${esc(x.credt)}</p><ul class="cr">${PH.map(h=>`<li><a href="${h.u}" target="_blank" rel="noopener">${esc(h.n[2])}</a> — ${esc(h.cr)}</li>`).join('')}${Object.values(HPI).map(h=>`<li><a href="https://commons.wikimedia.org/wiki/File:${h[1]}" target="_blank" rel="noopener">${esc(h[3])}</a> — ${esc(h[2])}</li>`).join('')}</ul></div>`;
+ $('fcols').innerHTML=`<div class="fcol ${u}"><a class="brand fbrand" href="#top"><span class="lgpill"><img class="logo" src="img/logo.webp" srcset="img/logo.webp 1x, img/logo@2x.webp 2x" width="171" height="56" alt="Muft Ilaj Pakistan" loading="lazy"></span></a><p class="fh">${x.about}</p><p>${esc(x.abt)}</p></div>
+ <div class="fcol"><p class="fh ${u}">${x.links}</p><ul>${LK.map(l=>`<li><a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a></li>`).join('')}</ul></div>
+ <div class="fcol"><p class="fh ${u}">${x.hl}</p><ul>${HL.map(h=>`<li>${h[0]}: <a href="tel:${h[1].replace(/-/g,'')}"><b>${h[1]}</b></a></li>`).join('')}</ul></div>
+ <div class="fcol"><p class="fh ${u}">${x.cred}</p><p class="${u}">${esc(x.credt)}</p><ul class="cr">${PH.map(h=>`<li><a href="${h.u}" target="_blank" rel="noopener">${esc(h.n[2])}</a> — ${esc(h.cr)}</li>`).join('')}${Object.values(HPI).map(h=>`<li><a href="https://commons.wikimedia.org/wiki/File:${h[1]}" target="_blank" rel="noopener">${esc(h[3])}</a> — ${esc(h[2])}</li>`).join('')}</ul></div>`;
  $('fbot').innerHTML=`<span class="${u}">${esc(x.bot)}${CHECKED}</span>`;}
 $('fgrid').addEventListener('click',e=>{const b=e.target.closest('.fbtn');if(!b)return;const h=PH[+b.dataset.k];gs.p=h.p;gs.d=h.d;gs.v=(GH.find(g=>g.p===h.p&&g.d===h.d)||{}).v||'';gs.t=new Set();gs.q='';$('gq').value='';gTexts();$('govt').scrollIntoView({behavior:'smooth',block:'start'});});
 function save(){try{localStorage.setItem('mi-lang',L)}catch(e){}}

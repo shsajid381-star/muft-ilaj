@@ -57,3 +57,10 @@ a.map{font-size:.75rem;margin-left:.35rem;white-space:nowrap;color:#145a3c}
 .legal article>p.ro a{display:inline;background:none;color:var(--g);padding:0;box-shadow:none;border-radius:0;font-weight:600;text-decoration:underline}
 .legal .ro{background:#f3f8f5;border-left:4px solid #d6a630;padding:.6rem 1rem;border-radius:6px;font-size:.95rem}
 /* /legal */
+/* headings: headings.py */
+h3{font-size:19px;line-height:1.35;margin:26px 0 6px;color:light-dark(#17251e,#e7f1ec)}
+h2+h3,h2+p+h3{margin-top:16px}
+h3+p{margin-top:0}
+h4{font-size:17px;font-weight:800;line-height:1.35;margin:18px 0 4px}
+@media(max-width:600px){h3{font-size:17.5px;margin-top:22px}h4{font-size:16px}}
+/* end headings */
