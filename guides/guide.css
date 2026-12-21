@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Figtree:wght@400;600;800&display=swap");
+/* fonts: apply_trust.py */@font-face{font-family:"Plus Jakarta Sans";font-style:normal;font-weight:200 800;font-display:swap;src:url(../fonts/jakarta.woff2) format("woff2")}@font-face{font-family:"Figtree";font-style:normal;font-weight:300 900;font-display:swap;src:url(../fonts/figtree.woff2) format("woff2")}@font-face{font-family:"Noto Nastaliq Urdu";font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/nastaliq.woff2) format("woff2");unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FDFF,U+FE70-FEFC}@font-face{font-family:"Noto Nastaliq Urdu";font-style:normal;font-weight:400 700;font-display:swap;src:url(../fonts/nastaliq-latin.woff2) format("woff2");unicode-range:U+0020-007E,U+00A0,U+00B7,U+2013-2026,U+2192}/* end fonts */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1411);--ink:light-dark(#17251e,#e7f1ec);--mut:light-dark(#53645d,#9db3aa);--g:light-dark(#145a3c,#5fd1a3);--gb:light-dark(#eaf4ee,#13281f);--line:light-dark(#d6e4dc,#263a31);--gold:#d6a630}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -41,6 +41,7 @@ li{margin:4px 0}
 .nm-hint{font-size:.9rem;color:#4b5d54}
 
 
+
 /* il: interlink.py */
 .more-guides{background:#f3f8f5;border-left:4px solid #d6a630;padding:.6rem 1rem;margin:1.4rem 0;border-radius:6px}.more-guides .mg-h{font-weight:700;margin:0 0 .3rem}.more-guides ul{margin:0;padding-left:1.2rem;columns:2 16rem}.more-guides li{margin:.15rem 0;break-inside:avoid}
 /* /il */
@@ -51,7 +52,7 @@ li{margin:4px 0}
 .toc ol{margin:.4rem 0 .2rem 1.2rem;padding:0}
 a.map{font-size:.75rem;margin-left:.35rem;white-space:nowrap;color:#145a3c}
 .related{background:#f3f8f5;padding:.6rem 1rem;border-radius:6px}
-#sources li{font-size:.85rem;word-break:break-word}
+#sources~ul li{font-size:.85rem;overflow-wrap:anywhere}
 /* legal: make_legal.py */
 .gfoot .flegal{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.15);font-size:14px}
 .gfoot .fcopy{margin:10px 0 0;font-size:13px;color:#b9d3c6}
@@ -67,3 +68,16 @@ h3+p{margin-top:0}
 h4{font-size:17px;font-weight:800;line-height:1.35;margin:18px 0 4px}
 @media(max-width:600px){h3{font-size:17.5px;margin-top:22px}h4{font-size:16px}}
 /* end headings */
+/* trust: apply_trust.py */
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:14px 0 20px}
+.hl a{display:block;padding:8px 12px;border-radius:10px;background:var(--gb);border:1px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.35}
+.hl a:hover{border-color:var(--g)}
+.hl b{display:block;font-size:18px;color:var(--g)}
+.hl span{font-size:13.5px;color:var(--mut)}
+.hl a[href="tel:1122"]{background:#b3261e;border-color:#b3261e}.hl a[href="tel:1122"] b,.hl a[href="tel:1122"] span{color:#fff}
+.rep{margin:28px 0 20px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;background:var(--gb)}
+.rep p{margin:0 0 8px}.rep p:last-child{margin:0}
+.rep a.rep-b{display:inline-block;background:#145a3c;color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px;margin-right:8px}
+.rep-m,.rep-d{font-size:14px;color:var(--mut);overflow-wrap:anywhere}
+@media(max-width:600px){.hl{grid-template-columns:1fr 1fr}.hl b{font-size:17px}}
+/* /trust */
