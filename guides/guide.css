@@ -44,6 +44,8 @@ li{margin:4px 0}
 
 
 
+
+
 /* il: interlink.py */
 .more-guides{background:#f3f8f5;border-left:4px solid #d6a630;padding:.6rem 1rem;margin:1.4rem 0;border-radius:6px}.more-guides .mg-h{font-weight:700;margin:0 0 .3rem}.more-guides ul{margin:0;padding-left:1.2rem;columns:2 16rem}.more-guides li{margin:.15rem 0;break-inside:avoid}
 /* /il */
@@ -81,5 +83,6 @@ h4{font-size:17px;font-weight:800;line-height:1.35;margin:18px 0 4px}
 .rep p{margin:0 0 8px}.rep p:last-child{margin:0}
 .rep a.rep-b{display:inline-block;background:#145a3c;color:#fff;text-decoration:none;font-weight:700;padding:10px 16px;border-radius:10px;margin-right:8px}
 .rep-m,.rep-d{font-size:14px;color:var(--mut);overflow-wrap:anywhere}
+.crumbs{margin-bottom:.8rem}
 @media(max-width:600px){.hl{grid-template-columns:1fr 1fr}.hl b{font-size:17px}}
 /* /trust */
