@@ -1,0 +1,41 @@
+/* Urdu pages (hosting/ur/make_ur.py). Loaded after guides/guide.css. */
+body{font-family:"Noto Nastaliq Urdu","Plus Jakarta Sans",serif;font-size:17px;line-height:2.25}
+h1{line-height:1.85;font-size:clamp(25px,4.2vw,38px);margin-bottom:12px}
+h1::before{content:"مفت علاج گائیڈ";font-size:14px;letter-spacing:0;line-height:2;margin-bottom:2px}
+h2{line-height:2;font-size:clamp(21px,3vw,27px);padding-left:0;border-left:0;padding-right:12px;border-right:4px solid var(--gold);margin:34px 0 8px;scroll-margin-top:12px}
+h3{line-height:2.1;font-size:18.5px}
+article p{margin:10px 0}
+/* guide.css turns the link of the second paragraph into a button; not here */
+article>p:first-of-type+p a{display:inline;background:none;color:var(--g);padding:0;box-shadow:none;border-radius:0;font-weight:inherit;text-decoration:underline}
+a{text-underline-offset:7px}
+th,td{text-align:right;min-width:8em;line-height:2.1}
+td.num{direction:ltr;text-align:right;min-width:0}
+th{min-width:5.5em}
+.c2{display:table;overflow:hidden}.c2 th,.c2 td{min-width:0}
+@media(min-width:700px){.c3{display:table;overflow:hidden}}
+bdi,.ph{font-family:"Plus Jakarta Sans",Figtree,system-ui,sans-serif}
+.ph{direction:ltr;unicode-bidi:isolate;white-space:nowrap;font-weight:600}
+ul,ol{padding:0 1.5rem 0 0}
+li{margin:6px 0}
+.gtop .gback,.gfoot{line-height:2.1}
+.crumbs,.byline{line-height:2.2}
+.byline{margin-top:0}
+.toc{border-left:0;border-right:4px solid #d6a630}
+.toc summary{line-height:2.1}
+.toc ol{margin:.2rem 1.2rem .2rem 0}
+.toc a[href^="#"]:only-child{display:inline;background:none;color:var(--g);padding:0;box-shadow:none;font-weight:400;text-decoration:underline}
+.hl a{line-height:2}
+.hl b{direction:ltr;text-align:right;font-family:"Plus Jakarta Sans",sans-serif;line-height:1.5}
+.hl b.u{direction:rtl;font-family:inherit;line-height:2}
+.more-guides{border-left:0;border-right:4px solid #d6a630}
+.more-guides ul{padding:0 1.2rem 0 0}
+.rep a.rep-b{margin:0 0 6px 8px;line-height:2}
+.rep-m,#sources~ul{direction:ltr;font-family:"Plus Jakarta Sans",sans-serif;line-height:1.6}
+.rep-m{display:inline-block}
+#sources~ul{text-align:left;padding:0 0 0 1.2rem}
+a[hreflang=en]:not(.lang)::after{content:"EN";font:600 10px/1 "Plus Jakarta Sans",sans-serif;display:inline-block;margin-right:5px;padding:2px 4px;border:1px solid currentColor;border-radius:4px;opacity:.7;vertical-align:middle;text-decoration:none}
+.lang{font-family:"Plus Jakarta Sans",sans-serif;font-size:14px}
+.hero figcaption{line-height:2.1}
+.gfoot .fcopy{font-family:"Plus Jakarta Sans",sans-serif}
+@media(max-width:600px){body{font-size:16px}.hl b{font-size:16px}}
+@media(prefers-color-scheme:dark){.crumbs,.crumbs a,.byline,.byline a{color:var(--mut)}.toc,.more-guides{background:var(--gb)}}
