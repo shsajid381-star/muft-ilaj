@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://memorable-darkred-ostrich-95.hostingersite.com/sitemap.xml
+Sitemap: https://muftilajpk.com/sitemap.xml
