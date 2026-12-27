@@ -92,3 +92,11 @@ h4{font-size:17px;font-weight:800;line-height:1.35;margin:18px 0 4px}
 .crumbs{margin-bottom:.8rem}
 @media(max-width:600px){.hl{grid-template-columns:1fr 1fr}.hl b{font-size:17px}}
 /* /trust */
+/* hb: apply_hospital_box.py */
+.hb{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin:0 0 20px;background:var(--line);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;overflow:hidden}
+.hb div{background:var(--bg);padding:10px 14px}
+.hb dt{font-size:13.5px;font-weight:700;color:var(--mut)}
+.hb dd{margin:2px 0 0;font-size:16px;line-height:1.45;overflow-wrap:anywhere}
+.hb dd a{font-weight:700;white-space:nowrap}
+@media(max-width:600px){.hb{grid-template-columns:1fr}.hb div{padding:8px 12px}}
+/* /hb */
