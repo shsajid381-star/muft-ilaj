@@ -8,6 +8,10 @@ Options -Indexes
 
 RewriteEngine On
 
+# Merged pages
+RewriteRule ^guides/free-cancer-hospital-in-karachi(\.html)?$ https://muftilajpk.com/guides/cancer-hospital-karachi.html [R=301,L]
+RewriteRule ^guides/sehat-card-balance-check(\.html)?$ https://muftilajpk.com/guides/sehat-card-check.html [R=301,L]
+
 # Old temporary domain and www -> main domain
 RewriteCond %{REQUEST_URI} !^/\.well-known/
 RewriteCond %{HTTP_HOST} ^(www\.)?memorable-darkred-ostrich-95\.hostingersite\.com$ [NC,OR]
