@@ -362,7 +362,7 @@ h1,h2,h3,.sh2,.dhead,.ctitle,.bt b,.pt b,.sc b{font-family:"Plus Jakarta Sans",M
 .pbox{background:var(--g1)}
 .pbox .ctitle{color:#fff}.pbox .csub,.pbox .chead p{color:#cfe3d7}
 .pbox .pt{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-bottom:3px solid var(--gd);color:#fff;border-radius:14px;box-shadow:none}
-.pbox .pt b{color:var(--gd)}.pbox .pt small{color:#cfe3d7}
+.pbox .pt b{color:var(--gd)}.pbox .pt small{color:#cfe3d7;opacity:1}
 .pbox .pt:hover,.pbox .pt[aria-pressed=true]{background:var(--gd);border-color:var(--gd);color:#17251e}
 .pbox .pt:hover b,.pbox .pt[aria-pressed=true] b,.pbox .pt:hover small,.pbox .pt[aria-pressed=true] small{color:#17251e}
 /* cards */
@@ -441,9 +441,9 @@ footer{border-top:4px solid var(--gd);background:var(--g2);color:#c6ddd0}
 .slb{direction:ltr;position:absolute;top:50%;z-index:12;width:40px;height:40px;margin-top:-20px;border:0;border-radius:0;background:rgba(0,0,0,.5);color:#fff;font:400 26px/40px sans-serif;padding:0;cursor:pointer;box-shadow:none;transition:background .3s}
 .slb:hover{background:#000;color:#fff}
 .slp{left:20px}.sln{right:20px}
-.sld{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);z-index:12;display:flex;gap:5px;direction:ltr}
-.sld button{width:15px;height:15px;border-radius:0;border:0;background:rgba(255,255,255,.3);padding:0;cursor:pointer;transition:background .3s}
-.sld button:hover,.sld button.on{width:15px;background:#fff;border:0}
+.sld{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);z-index:12;display:flex;gap:0;direction:ltr}
+.sld button{box-sizing:border-box;width:24px;height:24px;border-radius:0;border:0;background:rgba(255,255,255,.3) content-box;padding:4.5px;cursor:pointer;transition:background .3s}
+.sld button:hover,.sld button.on{background:#fff content-box;border:0}
 @media(max-width:767px){.slb,.sld{display:none}.strip figcaption{padding:26px 12px 10px;font-size:13px}.strip figcaption small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.strip figure.in,.strip figure.out{animation:none}}
 .hbar{padding:0!important}
@@ -462,7 +462,7 @@ footer{border-top:4px solid var(--gd);background:var(--g2);color:#c6ddd0}
 .hbar .navin a{flex:none;color:#fff;font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:0;padding:26px 9px;border:0;background:transparent;box-shadow:none;white-space:nowrap;transition:color .2s,box-shadow .2s}
 :root[lang=ur] .hbar .navin a{font-size:15px;text-transform:none;padding:22px 9px}
 .hbar .navin a:first-child{color:#fff;box-shadow:none}
-.hbar .navin a:hover,.hbar .navin a.on{color:#d6a630;background:transparent;box-shadow:inset 0 -3px 0 #d6a630}
+.hbar .navin a:hover,.hbar .navin a.on{color:#f0c44c;background:transparent;box-shadow:inset 0 -3px 0 #d6a630}
 .hcall{flex:none;display:inline-flex;align-items:center;gap:6px;background:#d6a630;color:#17251e;text-decoration:none;font-weight:700;font-size:13px;padding:10px 18px;border-radius:10px;margin:16px 0;white-space:nowrap;box-shadow:0 1px 0 rgba(255,255,255,.35) inset,0 -3px 0 rgba(0,0,0,.18) inset,0 8px 16px -8px rgba(0,0,0,.5);transition:background .2s,transform .12s}
 .hcall:hover{background:#e7bb48}.hcall:active{transform:translateY(2px)}
 .nav{display:none}
@@ -474,7 +474,7 @@ footer{border-top:4px solid var(--gd);background:var(--g2);color:#c6ddd0}
 .hasdd{position:relative;flex:none;display:flex}
 .hasdd>a::after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:translateY(-3px) rotate(45deg);margin-inline-start:7px;transition:transform .2s}
 .hasdd:hover>a::after,.hasdd:focus-within>a::after{transform:translateY(0) rotate(225deg)}
-.hasdd:hover>a,.hasdd:focus-within>a{color:#d6a630;box-shadow:inset 0 -3px 0 #d6a630}
+.hasdd:hover>a,.hasdd:focus-within>a{color:#f0c44c;box-shadow:inset 0 -3px 0 #d6a630}
 .ddm{list-style:none;margin:0;padding:6px 0;position:absolute;top:100%;inset-inline-start:0;min-width:230px;background:#fff;border-top:3px solid #d6a630;border-radius:0 0 10px 10px;box-shadow:0 18px 40px -15px rgba(0,0,0,.35),0 2px 6px rgba(0,0,0,.06);z-index:40;opacity:0;visibility:hidden;transform:perspective(600px) rotateX(-12deg) translateY(8px);transform-origin:top center;transition:opacity .22s,transform .22s,visibility .22s}
 .hasdd:hover .ddm,.hasdd:focus-within .ddm{opacity:1;visibility:visible;transform:none}
 .ddm li{margin:0}
